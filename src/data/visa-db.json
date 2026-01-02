@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "destination_country": "France",
+    "passport_nationality": "Bangladesh",
+    "visa_required": "YES",
+    "visa_type": "Short-stay Schengen Tourist Visa",
+    "max_stay_days": 90,
+    "visa_steps": [
+      "Fill the online application form on the official France-Visas website.",
+      "Book an appointment at the VFS Global center in Dhaka.",
+      "Prepare all required documents including flight reservation and insurance.",
+      "Attend the appointment for biometric data collection and document submission."
+    ],
+    "required_documents": [
+      "Valid Passport (at least 3 months validity beyond stay)",
+      "Two recent passport-size photos",
+      "Travel Health Insurance (min coverage €30,000)",
+      "Proof of accommodation (Hotel booking or Invitation)",
+      "Flight Itinerary",
+      "Bank Statements (last 6 months)"
+    ],
+    "official_links": [
+      "France-Visas (Official Application): https://france-visas.gouv.fr",
+      "VFS Global (Appointment): https://visa.vfsglobal.com/bgd/en/fra"
+    ]
+  },
+  {
+    "id": "2",
+    "destination_country": "Japan",
+    "passport_nationality": "United States",
+    "visa_required": "NO",
+    "visa_type": "Visa Exemption",
+    "max_stay_days": 90,
+    "visa_steps": [
+      "Ensure passport is valid for the duration of stay.",
+      "Fill out the Disembarkation Card upon arrival."
+    ],
+    "required_documents": [
+      "Valid Passport"
+    ],
+    "official_links": [
+      "Ministry of Foreign Affairs of Japan: https://www.mofa.go.jp/j_info/visit/visa/index.html"
+    ]
+  }
+]
